@@ -1,0 +1,2275 @@
+{
+  "meta": {
+    "total": 140,
+    "source": "https://eucharisticmiracles.faith",
+    "catalog": "Saint Carlo Acutis — The Eucharistic Miracles of the World",
+    "updated": "2026-06-20"
+  },
+  "miracles": [
+    {
+      "id": "legnica",
+      "name": "Legnica",
+      "location": "Legnica, Poland",
+      "country": "Poland",
+      "year": 2013,
+      "yearLabel": "2013",
+      "century": "21st Century",
+      "types": [
+        "Blood",
+        "Scientific"
+      ],
+      "status": "Officially Recognized",
+      "summary": "On Christmas Day 2013, a consecrated Host was accidentally dropped during Mass at St. Hyacinth's Church in Legnica, Poland. Placed in water to dissolve per Church protocol, it instead developed a red stain. Forensic analysis at two Polish universities found tissue fragments most similar to human heart muscle with alterations that often appear during agony. Mitochondrial sequencing indicated human DNA, though the material was degraded.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/legnica"
+    },
+    {
+      "id": "vilakkannur",
+      "name": "Vilakkannur",
+      "location": "Vilakkannur, India",
+      "country": "India",
+      "year": 2013,
+      "yearLabel": "2013",
+      "century": "21st Century",
+      "types": [
+        "Apparition",
+        "Scientific"
+      ],
+      "status": "Vatican Approved",
+      "summary": "On November 15, 2013, during Mass at Christ the King Church in Vilakkannur, Kerala, Father Thomas Pathickal observed the face of Jesus Christ appear on the Host during consecration. After a decade of investigation, the Vatican officially recognized this as an authentic Eucharistic miracle on March 19, 2025, marking India's first Vatican-approved Eucharistic miracle.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/vilakkannur"
+    },
+    {
+      "id": "sok-ka",
+      "name": "Sokółka",
+      "location": "Sokółka, Poland",
+      "country": "Poland",
+      "year": 2008,
+      "yearLabel": "2008",
+      "century": "21st Century",
+      "types": [
+        "Blood",
+        "Scientific",
+        "Incorruption"
+      ],
+      "status": "Locally Recognized",
+      "summary": "During Mass at St. Anthony of Padua Church, a priest accidentally dropped a Host which was placed in water to dissolve. A week later, Sister Julia Dubowska discovered the Host had not dissolved and red stains appeared. Scientific analysis identified what appeared to be cardiac muscle tissue showing characteristics of trauma.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/sok-ka"
+    },
+    {
+      "id": "tixtla",
+      "name": "Tixtla",
+      "location": "Tixtla, Mexico",
+      "country": "Mexico",
+      "year": 2006,
+      "yearLabel": "2006",
+      "century": "21st Century",
+      "types": [
+        "Blood",
+        "Scientific"
+      ],
+      "status": "Diocese Approved",
+      "summary": "During a spiritual retreat with 600 attendees, a consecrated Host began exuding a reddish substance during Communion distribution. A multi-year investigation (2009-2012) led by Dr. Ricardo Castañón reported human blood (type AB) and cardiac muscle tissue. The findings were not published in peer-reviewed literature and are disputed by forensic critics; the diocesan process remains incomplete and Rome has not approved the case.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/tixtla"
+    },
+    {
+      "id": "chirattakonam",
+      "name": "Chirattakonam",
+      "location": "Chirattakonam (Trivandrum), India",
+      "country": "India",
+      "year": 2001,
+      "yearLabel": "2001",
+      "century": "21st Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Locally Recognized",
+      "summary": "During the Annual Novena to St. Jude Thaddeus, three dots appeared on a consecrated Host exposed for adoration, which developed over one week into a face resembling Christ crowned with thorns. The image became clearer during exposition on the day the Gospel of John 20 (Doubting Thomas) was read.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/chirattakonam"
+    },
+    {
+      "id": "buenos-aires",
+      "name": "Buenos Aires",
+      "location": "Buenos Aires, Argentina",
+      "country": "Argentina",
+      "year": 1996,
+      "yearLabel": "1996",
+      "century": "20th Century",
+      "types": [
+        "Blood",
+        "Scientific",
+        "Desecration",
+        "Incorruption"
+      ],
+      "status": "Investigated",
+      "summary": "Host that fell during Communion appeared to develop bloody tissue after being placed in water. Examined by Dr. Frederick Zugibe, who reported what appeared to be human cardiac muscle with signs of inflammation. The Church has never formally declared the event a miracle, and the analysis was not peer-reviewed.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/buenos-aires"
+    },
+    {
+      "id": "betania",
+      "name": "Betania",
+      "location": "Cúa, Venezuela",
+      "country": "Venezuela",
+      "year": 1991,
+      "yearLabel": "1991",
+      "century": "20th Century",
+      "types": [
+        "Blood",
+        "Apparition",
+        "Scientific"
+      ],
+      "status": "Locally Recognized",
+      "summary": "During midnight Mass on December 8, 1991, at the Marian shrine of Finca Betania near Cúa, Venezuela, Father Otty Ossa Aristizábal observed a consecrated Host begin to bleed. Scientific analysis confirmed human blood of type AB positive. The Host is preserved at the Augustinian convent in Los Teques.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/betania"
+    },
+    {
+      "id": "san-mauro-la-bruca",
+      "name": "San Mauro La Bruca",
+      "location": "San Mauro La Bruca, Italy",
+      "country": "Italy",
+      "year": 1969,
+      "yearLabel": "1969",
+      "century": "20th Century",
+      "types": [
+        "Incorruption",
+        "Desecration",
+        "Scientific"
+      ],
+      "status": "Locally Recognized",
+      "summary": "On July 25, 1969, stolen and desecrated Hosts were found and have remained perfectly preserved for over 50 years without any signs of decay.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/san-mauro-la-bruca"
+    },
+    {
+      "id": "rosano",
+      "name": "Rosano",
+      "location": "Rosano, Italy",
+      "country": "Italy",
+      "year": 1948,
+      "yearLabel": "1948",
+      "century": "20th Century",
+      "types": [
+        "Blood",
+        "Scientific"
+      ],
+      "status": "Documented",
+      "summary": "In 1948, a statue of the Sacred Heart of Jesus bled and wept in the monastery church, with medical analyses confirming real blood.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/rosano"
+    },
+    {
+      "id": "blessed-alexandrina-maria-da-costa-eucharistic-sustenance",
+      "name": "Blessed Alexandrina Maria da Costa - Eucharistic Sustenance",
+      "location": "Balasar, Portugal",
+      "country": "Portugal",
+      "year": 1942,
+      "yearLabel": "1942-1955",
+      "century": "20th Century",
+      "types": [
+        "Healing",
+        "Apparition"
+      ],
+      "status": "Documented",
+      "summary": "Portuguese mystic lived 13 years sustained only by the Eucharist, medically verified with complete absence of food and urine.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/blessed-alexandrina-maria-da-costa-eucharistic-sustenance"
+    },
+    {
+      "id": "divine-mercy-apparitions-to-st-faustina-kowalska",
+      "name": "Divine Mercy Apparitions to St. Faustina Kowalska",
+      "location": "Kraków, Poland",
+      "country": "Poland",
+      "year": 1931,
+      "yearLabel": "1931",
+      "century": "20th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Officially Recognized",
+      "summary": "Jesus appeared to St. Faustina showing His Sacred Heart with two rays representing Water and Blood from His pierced side.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/divine-mercy-apparitions-to-st-faustina-kowalska"
+    },
+    {
+      "id": "marthe-robin-s-eucharistic-sustenance",
+      "name": "Marthe Robin's Eucharistic Sustenance",
+      "location": "Châteauneuf-de-Galaure, France",
+      "country": "France",
+      "year": 1930,
+      "yearLabel": "1930",
+      "century": "20th Century",
+      "types": [
+        "Healing"
+      ],
+      "status": "Locally Recognized",
+      "summary": "Marthe Robin lived without food or drink for 53 years, sustained only by the Eucharist, while experiencing weekly stigmata and mystical phenomena.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/marthe-robin-s-eucharistic-sustenance"
+    },
+    {
+      "id": "teresa-neumann-s-eucharistic-sustenance",
+      "name": "Teresa Neumann's Eucharistic Sustenance",
+      "location": "Konnersreuth, Germany",
+      "country": "Germany",
+      "year": 1926,
+      "yearLabel": "1926",
+      "century": "20th Century",
+      "types": [
+        "Healing"
+      ],
+      "status": "Documented",
+      "summary": "Teresa Neumann lived for 36 years sustained only by the Holy Eucharist, receiving stigmata and experiencing Christ's Passion weekly.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/teresa-neumann-s-eucharistic-sustenance"
+    },
+    {
+      "id": "the-angel-of-peace",
+      "name": "The Angel of Peace",
+      "location": "Fatima, Portugal",
+      "country": "Portugal",
+      "year": 1916,
+      "yearLabel": "1916",
+      "century": "20th Century",
+      "types": [
+        "Apparition",
+        "Blood",
+        "Levitation"
+      ],
+      "status": "Documented",
+      "summary": "The Angel of Peace appeared three times to the shepherd children of Fatima, giving them Holy Communion with a Host from which drops of blood fell into the chalice.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/the-angel-of-peace"
+    },
+    {
+      "id": "silla",
+      "name": "Silla",
+      "location": "Silla, Spain",
+      "country": "Spain",
+      "year": 1907,
+      "yearLabel": "1907",
+      "century": "20th Century",
+      "types": [
+        "Incorruption",
+        "Desecration"
+      ],
+      "status": "Diocese Verified",
+      "summary": "Stolen Hosts recovered in 1907 have remained supernaturally preserved and incorrupt for over a century.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/silla"
+    },
+    {
+      "id": "tumaco",
+      "name": "Tumaco",
+      "location": "Tumaco, Colombia",
+      "country": "Colombia",
+      "year": 1906,
+      "yearLabel": "1906",
+      "century": "20th Century",
+      "types": [
+        "Blood"
+      ],
+      "status": "Diocese Verified",
+      "summary": "In 1906, during an earthquake and tsunami in Colombia, a monstrance containing the Blessed Sacrament turned red with Blood, which is preserved today.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/tumaco"
+    },
+    {
+      "id": "morne-rouge",
+      "name": "Morne-Rouge",
+      "location": "Morne-Rouge, France",
+      "country": "France",
+      "year": 1902,
+      "yearLabel": "1902",
+      "century": "20th Century",
+      "types": [
+        "Protection",
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Village spared from volcanic eruption when Jesus and His Sacred Heart appeared during Eucharistic adoration.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/morne-rouge"
+    },
+    {
+      "id": "saint-andr-de-la-r-union",
+      "name": "Saint-André de la Réunion",
+      "location": "Saint-André, France (La Réunion)",
+      "country": "France",
+      "year": 1902,
+      "yearLabel": "1902",
+      "century": "20th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Diocese Verified",
+      "summary": "The face of Jesus appeared in the Host during Mass, witnessed by thousands including children who first observed it.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/saint-andr-de-la-r-union"
+    },
+    {
+      "id": "eucharistic-healing-miracles-of-lourdes",
+      "name": "Eucharistic Healing Miracles of Lourdes",
+      "location": "Lourdes, France",
+      "country": "France",
+      "year": 1888,
+      "yearLabel": "1888",
+      "century": "19th Century",
+      "types": [
+        "Healing",
+        "Protection"
+      ],
+      "status": "Officially Recognized",
+      "summary": "Multiple miraculous healings during Eucharistic processions began in 1888 at Lourdes sanctuary, continuing to present day.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/eucharistic-healing-miracles-of-lourdes"
+    },
+    {
+      "id": "anne-louise-lateau-eucharistic-fasting-and-stigmata",
+      "name": "Anne-Louise Lateau Eucharistic Fasting and Stigmata",
+      "location": "Bois-d'Haine, Belgium",
+      "country": "Belgium",
+      "year": 1868,
+      "yearLabel": "1868-1871",
+      "century": "19th Century",
+      "types": [
+        "Healing"
+      ],
+      "status": "Documented",
+      "summary": "Anne-Louise Lateau lived for 12 years without eating, drinking, or sleeping, surviving only on the Eucharist while bearing the stigmata.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/anne-louise-lateau-eucharistic-fasting-and-stigmata"
+    },
+    {
+      "id": "eucharistic-miracles-in-the-life-of-blessed-mary-of-the-passion",
+      "name": "Eucharistic Miracles in the Life of Blessed Mary of the Passion",
+      "location": "San Giorgio a Cremano, Italy",
+      "country": "Italy",
+      "year": 1866,
+      "yearLabel": "1866-1912",
+      "century": "19th Century",
+      "types": [
+        "Levitation",
+        "Apparition"
+      ],
+      "status": "Documented",
+      "summary": "Multiple Eucharistic miracles occurred throughout the life of Blessed Mary of the Passion, including a Host flying to her lips and living solely on the Eucharist.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/eucharistic-miracles-in-the-life-of-blessed-mary-of-the-passion"
+    },
+    {
+      "id": "onil",
+      "name": "Onil",
+      "location": "Onil, Spain",
+      "country": "Spain",
+      "year": 1824,
+      "yearLabel": "1824",
+      "century": "19th Century",
+      "types": [
+        "Incorruption",
+        "Desecration"
+      ],
+      "status": "Documented",
+      "summary": "In 1824, a consecrated Host stolen in a monstrance was found intact in a field and has remained supernaturally preserved for over 200 years.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/onil"
+    },
+    {
+      "id": "bordeaux",
+      "name": "Bordeaux",
+      "location": "Bordeaux, France",
+      "country": "France",
+      "year": 1822,
+      "yearLabel": "1822",
+      "century": "19th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Diocese Approved",
+      "summary": "On February 3, 1822, during Mass, Jesus appeared visibly in the consecrated Host for over twenty minutes, witnessed by numerous faithful.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/bordeaux"
+    },
+    {
+      "id": "eucharistic-sustenance-of-blessed-anne-catherine-emmerich",
+      "name": "Eucharistic Sustenance of Blessed Anne Catherine Emmerich",
+      "location": "Dülmen, Germany",
+      "country": "Germany",
+      "year": 1811,
+      "yearLabel": "1811",
+      "century": "19th Century",
+      "types": [
+        "Healing",
+        "Apparition"
+      ],
+      "status": "Documented",
+      "summary": "Blessed Anne Catherine Emmerich lived for over 10 years sustained solely by the Eucharist and a little water, while bearing the stigmata.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/eucharistic-sustenance-of-blessed-anne-catherine-emmerich"
+    },
+    {
+      "id": "patierno-naples",
+      "name": "Patierno (Naples)",
+      "location": "Naples, Italy",
+      "country": "Italy",
+      "year": 1772,
+      "yearLabel": "1772",
+      "century": "18th Century",
+      "types": [
+        "Incorruption",
+        "Desecration",
+        "Scientific"
+      ],
+      "status": "Locally Recognized",
+      "summary": "In 1772, stolen Hosts buried under manure for a month were found perfectly intact, defying natural decomposition.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/patierno-naples"
+    },
+    {
+      "id": "childhood-communion-of-saint-gerard-majella",
+      "name": "Childhood Communion of Saint Gerard Majella",
+      "location": "Muro Lucano, Italy",
+      "country": "Italy",
+      "year": 1733,
+      "yearLabel": "1733",
+      "century": "18th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Saint Michael the Archangel brought Communion to 8-year-old Gerard after priest refused due to his age.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/childhood-communion-of-saint-gerard-majella"
+    },
+    {
+      "id": "scala",
+      "name": "Scala",
+      "location": "Scala, Italy",
+      "country": "Italy",
+      "year": 1732,
+      "yearLabel": "1732",
+      "century": "18th Century",
+      "types": [
+        "Apparition",
+        "Miraculous Behavior"
+      ],
+      "status": "Diocese Verified",
+      "summary": "In 1732, the signs of Christ's Passion appeared in an exposed Host for three consecutive months, witnessed by bishops and St. Alphonsus Liguori.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/scala"
+    },
+    {
+      "id": "siena",
+      "name": "Siena",
+      "location": "Siena, Italy",
+      "country": "Italy",
+      "year": 1730,
+      "yearLabel": "1730",
+      "century": "18th Century",
+      "types": [
+        "Incorruption",
+        "Desecration",
+        "Scientific"
+      ],
+      "status": "Documented",
+      "summary": "Hosts stolen in 1730 (351 in all) were recovered and have remained perfectly preserved for nearly 300 years without decay; some 223 survive today. Multiple scientific investigations confirm this defies natural laws of organic matter conservation.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/siena"
+    },
+    {
+      "id": "guardian-angel-communions-of-saint-maria-francesca-of-the-five-wounds",
+      "name": "Guardian Angel Communions of Saint Maria Francesca of the Five Wounds",
+      "location": "Naples, Italy",
+      "country": "Italy",
+      "year": 1715,
+      "yearLabel": "1715-1791",
+      "century": "18th Century",
+      "types": [
+        "Levitation",
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Guardian Angel brought Communion to bedridden saint, with priests witnessing consecrated elements disappearing during Mass.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/guardian-angel-communions-of-saint-maria-francesca-of-the-five-wounds"
+    },
+    {
+      "id": "miraculous-communion-of-saint-lucia-filippini",
+      "name": "Miraculous Communion of Saint Lucia Filippini",
+      "location": "Pitigliano, Italy",
+      "country": "Italy",
+      "year": 1700,
+      "yearLabel": "circa 1700",
+      "century": "17th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Documented",
+      "summary": "Host fragment escaped priest's hand and flew through air radiating light to rest on Saint Lucia's tongue.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/miraculous-communion-of-saint-lucia-filippini"
+    },
+    {
+      "id": "child-jesus-apparitions-to-blessed-thomas-of-cori",
+      "name": "Child Jesus Apparitions to Blessed Thomas of Cori",
+      "location": "Orvieto, Italy",
+      "country": "Italy",
+      "year": 1677,
+      "yearLabel": "1677-1729",
+      "century": "17th Century",
+      "types": [
+        "Apparition",
+        "Protection"
+      ],
+      "status": "Officially Recognized",
+      "summary": "Franciscan friar had various apparitions of Child Jesus during Mass celebrations.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/child-jesus-apparitions-to-blessed-thomas-of-cori"
+    },
+    {
+      "id": "les-ulmes",
+      "name": "Les Ulmes",
+      "location": "Les Ulmes, France",
+      "country": "France",
+      "year": 1668,
+      "yearLabel": "1668",
+      "century": "17th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Locally Recognized",
+      "summary": "On June 2, 1668, during Eucharistic adoration, a vision of a man in white tunic with crossed hands appeared in the exposed Host for fifteen minutes.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/les-ulmes"
+    },
+    {
+      "id": "montserrat",
+      "name": "Montserrat",
+      "location": "Montserrat, Spain",
+      "country": "Spain",
+      "year": 1657,
+      "yearLabel": "1657",
+      "century": "17th Century",
+      "types": [
+        "Fire",
+        "Apparition"
+      ],
+      "status": "Documented",
+      "summary": "In 1657, a girl witnessed her deceased father's soul in purgatory during three Masses, seeing him progress from flames to white robes and ascend to heaven.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/montserrat"
+    },
+    {
+      "id": "cava-dei-tirreni",
+      "name": "Cava dei Tirreni",
+      "location": "Cava de' Tirreni, Italy",
+      "country": "Italy",
+      "year": 1656,
+      "yearLabel": "1656",
+      "century": "17th Century",
+      "types": [
+        "Protection",
+        "Healing"
+      ],
+      "status": "Diocese Approved",
+      "summary": "During a devastating plague epidemic in May 1656, Fr. Paolo Franco blessed the city with the Blessed Sacrament, and the epidemic miraculously stopped.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/cava-dei-tirreni"
+    },
+    {
+      "id": "eten",
+      "name": "Eten",
+      "location": "Eten, Peru",
+      "country": "Peru",
+      "year": 1649,
+      "yearLabel": "1649",
+      "century": "17th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Diocese Verified",
+      "summary": "Child Jesus and three interconnected hearts appeared in a Host exposed for public adoration, with multiple witnessed apparitions.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/eten"
+    },
+    {
+      "id": "pressac",
+      "name": "Pressac",
+      "location": "Pressac, France",
+      "country": "France",
+      "year": 1643,
+      "yearLabel": "1643",
+      "century": "17th Century",
+      "types": [
+        "Fire",
+        "Protection"
+      ],
+      "status": "Documented",
+      "summary": "After a fire in 1643, a chalice was completely fused, but the consecrated Host inside remained perfectly intact under a bubble of melted tin.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/pressac"
+    },
+    {
+      "id": "turin",
+      "name": "Turin",
+      "location": "Turin, Italy",
+      "country": "Italy",
+      "year": 1640,
+      "yearLabel": "1640",
+      "century": "17th Century",
+      "types": [
+        "Fire",
+        "Protection",
+        "Desecration"
+      ],
+      "status": "Historically Recognized",
+      "summary": "In 1640, flames blazed from a ciborium, burning a French soldier attempting to desecrate Hosts.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/turin"
+    },
+    {
+      "id": "the-miracle-of-all-miracles-in-calanda",
+      "name": "The Miracle of All Miracles in Calanda",
+      "location": "Calanda, Spain",
+      "country": "Spain",
+      "year": 1640,
+      "yearLabel": "1640",
+      "century": "17th Century",
+      "types": [
+        "Healing"
+      ],
+      "status": "Locally Recognized",
+      "summary": "Miguel-Juan Pellicer's amputated leg was miraculously restored after three years through devotion to the Virgin of Pilar and the Eucharist.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/the-miracle-of-all-miracles-in-calanda"
+    },
+    {
+      "id": "dronero",
+      "name": "Dronero",
+      "location": "Dronero, Italy",
+      "country": "Italy",
+      "year": 1631,
+      "yearLabel": "1631",
+      "century": "17th Century",
+      "types": [
+        "Protection"
+      ],
+      "status": "Diocese Verified",
+      "summary": "On August 3, 1631, a devastating fire threatening the town was miraculously extinguished when a Capuchin friar blessed it with the Blessed Sacrament.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/dronero"
+    },
+    {
+      "id": "canosio",
+      "name": "Canosio",
+      "location": "Canosio, Italy",
+      "country": "Italy",
+      "year": 1630,
+      "yearLabel": "1630",
+      "century": "17th Century",
+      "types": [
+        "Protection"
+      ],
+      "status": "Diocese Verified",
+      "summary": "In 1630, Father Antonio Reinardi stopped a catastrophic flood by blessing the raging waters with the Blessed Sacrament, saving the village of Canosio from destruction.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/canosio"
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "location": "Rome, Italy",
+      "country": "Italy",
+      "year": 1610,
+      "yearLabel": "1610",
+      "century": "17th Century",
+      "types": [
+        "Blood",
+        "Incorruption"
+      ],
+      "status": "Historically Recognized",
+      "summary": "In 1610, a doubting priest dropped the Host during Mass, leaving a bloodstain on the marble steps that remains visible to this day.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/rome"
+    },
+    {
+      "id": "faverney",
+      "name": "Faverney",
+      "location": "Faverney, France",
+      "country": "France",
+      "year": 1608,
+      "yearLabel": "1608",
+      "century": "17th Century",
+      "types": [
+        "Fire",
+        "Levitation",
+        "Desecration"
+      ],
+      "status": "Officially Recognized",
+      "summary": "A fire consumed the altar in 1608, but the monstrance containing the Blessed Sacrament remained suspended in air for 33 hours, witnessed by more than a thousand people.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/faverney"
+    },
+    {
+      "id": "mogoro",
+      "name": "Mogoro",
+      "location": "Mogoro, Italy",
+      "country": "Italy",
+      "year": 1604,
+      "yearLabel": "1604",
+      "century": "17th Century",
+      "types": [
+        "Incorruption",
+        "Desecration"
+      ],
+      "status": "Diocese Verified",
+      "summary": "In 1604, two men in mortal sin dropped Hosts that left permanent imprints on stone.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/mogoro"
+    },
+    {
+      "id": "alcal",
+      "name": "Alcalá",
+      "location": "Alcalá de Henares, Spain",
+      "country": "Spain",
+      "year": 1597,
+      "yearLabel": "1597",
+      "century": "16th Century",
+      "types": [
+        "Incorruption",
+        "Desecration"
+      ],
+      "status": "Documented",
+      "summary": "Stolen consecrated Hosts remained intact for 17+ years while unconsecrated hosts decomposed, surviving until lost in 1936.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/alcal"
+    },
+    {
+      "id": "pibrac",
+      "name": "Pibrac",
+      "location": "Pibrac, Francecirca",
+      "country": "Francecirca",
+      "year": 1589,
+      "yearLabel": "1589-1600",
+      "century": "16th Century",
+      "types": [
+        "Protection"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Waters of a violent stream miraculously divided to allow Saint Germaine Cousin to cross and attend Holy Mass.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/pibrac"
+    },
+    {
+      "id": "gorkum-escorial",
+      "name": "Gorkum-Escorial",
+      "location": "Gorinchem, Netherlands",
+      "country": "Netherlands",
+      "year": 1572,
+      "yearLabel": "1572",
+      "century": "16th Century",
+      "types": [
+        "Blood",
+        "Desecration",
+        "Incorruption"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Protestant mercenaries desecrated a consecrated Host in Gorkum, which miraculously bled when trampled, forming three small wounds in a hoop shape.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/gorkum-escorial"
+    },
+    {
+      "id": "veroli",
+      "name": "Veroli",
+      "location": "Veroli, Italy",
+      "country": "Italy",
+      "year": 1570,
+      "yearLabel": "1570",
+      "century": "16th Century",
+      "types": [
+        "Apparition",
+        "Miraculous Behavior"
+      ],
+      "status": "Vatican Approved",
+      "summary": "In 1570, the Child Jesus appeared in an exposed Host during Forty Hours adoration.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/veroli"
+    },
+    {
+      "id": "alcoy",
+      "name": "Alcoy",
+      "location": "Alcoy, Spain",
+      "country": "Spain",
+      "year": 1568,
+      "yearLabel": "1568",
+      "century": "16th Century",
+      "types": [
+        "Protection",
+        "Miraculous Behavior",
+        "Desecration"
+      ],
+      "status": "Diocese Verified",
+      "summary": "A statue of the Child Jesus miraculously pointed to where stolen consecrated Hosts were hidden, leading to their recovery.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/alcoy"
+    },
+    {
+      "id": "miraculous-communion-of-saint-stanislaus-kostka",
+      "name": "Miraculous Communion of Saint Stanislaus Kostka",
+      "location": "Vienna, Austria",
+      "country": "Austria",
+      "year": 1567,
+      "yearLabel": "1567",
+      "century": "16th Century",
+      "types": [
+        "Apparition",
+        "Healing"
+      ],
+      "status": "Officially Recognized",
+      "summary": "Saint Stanislaus Kostka received Holy Communion from Saint Barbara and two angels while gravely ill, leading to his miraculous recovery.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/miraculous-communion-of-saint-stanislaus-kostka"
+    },
+    {
+      "id": "morrovalle",
+      "name": "Morrovalle",
+      "location": "Morrovalle, Italy",
+      "country": "Italy",
+      "year": 1560,
+      "yearLabel": "1560",
+      "century": "16th Century",
+      "types": [
+        "Fire",
+        "Incorruption"
+      ],
+      "status": "Documented",
+      "summary": "In 1560, a Host survived a fire that destroyed a Franciscan church and burned its pyx.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/morrovalle"
+    },
+    {
+      "id": "asti",
+      "name": "Asti",
+      "location": "Asti, Italy",
+      "country": "Italy",
+      "year": 1535,
+      "yearLabel": "1535",
+      "century": "16th Century",
+      "types": [
+        "Blood"
+      ],
+      "status": "Vatican Approved",
+      "summary": "On July 25, 1535, blood gushed from the consecrated Host during Mass, witnessed by the congregation. Pope Paul III granted plenary indulgences for this miracle.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/asti"
+    },
+    {
+      "id": "marseille-en-beauvais",
+      "name": "Marseille-En-Beauvais",
+      "location": "Marseille-en-Beauvaisis, France",
+      "country": "France",
+      "year": 1533,
+      "yearLabel": "1533",
+      "century": "16th Century",
+      "types": [
+        "Incorruption",
+        "Protection",
+        "Healing",
+        "Desecration"
+      ],
+      "status": "Documented",
+      "summary": "Stolen Hosts abandoned under a rock during a snowstorm in 1533 were found in perfect condition, with no snow on the rock that protected them.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/marseille-en-beauvais"
+    },
+    {
+      "id": "ponferrada",
+      "name": "Ponferrada",
+      "location": "Ponferrada, Spain",
+      "country": "Spain",
+      "year": 1533,
+      "yearLabel": "1533",
+      "century": "16th Century",
+      "types": [
+        "Protection",
+        "Miraculous Behavior",
+        "Desecration"
+      ],
+      "status": "Diocese Verified",
+      "summary": "In 1533, a stolen tabernacle became impossibly heavy to throw away, and miraculous lights and doves led to the discovery of the sacred Hosts.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/ponferrada"
+    },
+    {
+      "id": "our-lady-of-guadalupe-apparition-and-miraculous-image",
+      "name": "Our Lady of Guadalupe Apparition and Miraculous Image",
+      "location": "Mexico City, Mexico",
+      "country": "Mexico",
+      "year": 1531,
+      "yearLabel": "1531",
+      "century": "16th Century",
+      "types": [
+        "Apparition",
+        "Scientific",
+        "Healing"
+      ],
+      "status": "Officially Recognized",
+      "summary": "Virgin Mary appeared to Juan Diego on Tepeyac Hill, leaving miraculous image on his tilma and healing his uncle. The tilma's 490+ year preservation and scientifically unexplained image formation demonstrate extraordinary characteristics. Included in Eucharistic miracles exhibition because the apparition led to mass conversions to Eucharistic faith.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/our-lady-of-guadalupe-apparition-and-miraculous-image"
+    },
+    {
+      "id": "salzano",
+      "name": "Salzano",
+      "location": "Salzano, Italy",
+      "country": "Italy",
+      "year": 1517,
+      "yearLabel": "1517",
+      "century": "16th Century",
+      "types": [
+        "Miraculous Behavior",
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "In 1517, donkeys knelt before the Eucharist being carried to a dying person, demonstrating recognition of Christ's Real Presence even by animals.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/salzano"
+    },
+    {
+      "id": "volterra",
+      "name": "Volterra",
+      "location": "Volterra, Italy",
+      "country": "Italy",
+      "year": 1472,
+      "yearLabel": "1472",
+      "century": "15th Century",
+      "types": [
+        "Levitation",
+        "Protection",
+        "Desecration",
+        "Fire"
+      ],
+      "status": "Historically Recognized",
+      "summary": "In 1472, a sacrilegious soldier was struck blind, then an earthquake shook Volterra.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/volterra"
+    },
+    {
+      "id": "st-nicholas-of-fl-e-eucharistic-fasting",
+      "name": "St. Nicholas of Flüe Eucharistic Fasting",
+      "location": "Sachseln, Switzerland",
+      "country": "Switzerland",
+      "year": 1467,
+      "yearLabel": "1467-1487",
+      "century": "15th Century",
+      "types": [
+        "Healing"
+      ],
+      "status": "Documented",
+      "summary": "St. Nicholas of Flüe lived for 20 years as a hermit consuming only the Eucharist, with no other food or drink.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/st-nicholas-of-fl-e-eucharistic-fasting"
+    },
+    {
+      "id": "miracle-of-the-fire-at-meerssen-1465",
+      "name": "Miracle of the Fire at Meerssen (1465)",
+      "location": "Meerssen, Netherlands",
+      "country": "Netherlands",
+      "year": 1465,
+      "yearLabel": "1465",
+      "century": "15th Century",
+      "types": [
+        "Fire",
+        "Protection"
+      ],
+      "status": "Locally Recognized",
+      "summary": "A farmer rescued the relic of the Blood-stained Host from a fire that destroyed the whole church, leaving it completely unharmed.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/miracle-of-the-fire-at-meerssen-1465"
+    },
+    {
+      "id": "la-rochelle",
+      "name": "La Rochelle",
+      "location": "La Rochelle, France",
+      "country": "France",
+      "year": 1461,
+      "yearLabel": "1461",
+      "century": "15th Century",
+      "types": [
+        "Healing"
+      ],
+      "status": "Locally Recognized",
+      "summary": "In 1461, a twelve-year-old boy paralyzed and mute since age seven was instantly healed when he received Holy Communion on Easter Sunday.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/la-rochelle"
+    },
+    {
+      "id": "turin",
+      "name": "Turin",
+      "location": "Turin, Italy",
+      "country": "Italy",
+      "year": 1453,
+      "yearLabel": "1453",
+      "century": "15th Century",
+      "types": [
+        "Levitation",
+        "Protection",
+        "Miraculous Behavior"
+      ],
+      "status": "Vatican Approved",
+      "summary": "In 1453, a stolen Host rose into the air glowing like the sun after falling from a mule, and descended into a chalice held by the bishop.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/turin"
+    },
+    {
+      "id": "ettiswill",
+      "name": "Ettiswill",
+      "location": "Ettiswil, Switzerland",
+      "country": "Switzerland",
+      "year": 1447,
+      "yearLabel": "1447",
+      "century": "15th Century",
+      "types": [
+        "Incorruption",
+        "Desecration",
+        "Levitation",
+        "Fire"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Eucharistic miracle occurred in Ettiswil, Switzerland in 1447. Specific details of the miracle are not available in existing documentation.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/ettiswill"
+    },
+    {
+      "id": "avignon",
+      "name": "Avignon",
+      "location": "Avignon, France",
+      "country": "France",
+      "year": 1433,
+      "yearLabel": "1433",
+      "century": "15th Century",
+      "types": [
+        "Protection"
+      ],
+      "status": "Locally Recognized",
+      "summary": "During a massive flood in 1433, the Rhone River rose into a church but left the center aisle perfectly dry around the exposed Blessed Sacrament.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/avignon"
+    },
+    {
+      "id": "dijon",
+      "name": "Dijon",
+      "location": "Dijon, France",
+      "country": "France",
+      "year": 1430,
+      "yearLabel": "1430",
+      "century": "15th Century",
+      "types": [
+        "Blood",
+        "Desecration",
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "A woman cut a stolen Host with a knife in 1430, causing it to bleed. The blood dried leaving an image of Jesus seated on a throne with Passion instruments.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/dijon"
+    },
+    {
+      "id": "alkmaar",
+      "name": "Alkmaar",
+      "location": "Alkmaar, Netherlands",
+      "country": "Netherlands",
+      "year": 1429,
+      "yearLabel": "1429",
+      "century": "15th Century",
+      "types": [
+        "Blood",
+        "Incorruption",
+        "Apparition",
+        "Protection"
+      ],
+      "status": "Diocese Verified",
+      "summary": "Consecrated wine miraculously transformed into visible Blood when accidentally spilled by priest Folkert during his first Mass.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/alkmaar"
+    },
+    {
+      "id": "zaragoza",
+      "name": "Zaragoza",
+      "location": "Zaragoza, Spain",
+      "country": "Spain",
+      "year": 1427,
+      "yearLabel": "1427",
+      "century": "15th Century",
+      "types": [
+        "Apparition",
+        "Fire",
+        "Miraculous Behavior"
+      ],
+      "status": "Diocese Verified",
+      "summary": "A consecrated Host stolen for a love potion revealed the Baby Jesus, who remained unharmed even when placed in fire.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/zaragoza"
+    },
+    {
+      "id": "carmelite-monastery-eucharistic-miracle-near-siena",
+      "name": "Carmelite Monastery Eucharistic Miracle near Siena",
+      "location": "Siena, Italy",
+      "country": "Italy",
+      "year": 1423,
+      "yearLabel": "1423",
+      "century": "15th Century",
+      "types": [
+        "Healing",
+        "Apparition",
+        "Blood"
+      ],
+      "status": "Documented",
+      "summary": "A Carmelite monk tormented by doubts about the Real Presence was freed from the devil after receiving Holy Communion.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/carmelite-monastery-eucharistic-miracle-near-siena"
+    },
+    {
+      "id": "bergen",
+      "name": "Bergen",
+      "location": "Bergen op Zoom, Netherlands",
+      "country": "Netherlands",
+      "year": 1421,
+      "yearLabel": "1421",
+      "century": "15th Century",
+      "types": [
+        "Blood",
+        "Incorruption",
+        "Protection",
+        "Desecration"
+      ],
+      "status": "Diocese Verified",
+      "summary": "Consecrated Hosts thrown in river by doubting priest were later found floating and stained with Blood.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/bergen"
+    },
+    {
+      "id": "guadalupe",
+      "name": "Guadalupe",
+      "location": "Guadalupe, Spain",
+      "country": "Spain",
+      "year": 1420,
+      "yearLabel": "1420",
+      "century": "15th Century",
+      "types": [
+        "Miraculous Behavior"
+      ],
+      "status": "Historically Recognized",
+      "summary": "A Eucharistic miracle occurred at the Royal Monastery of Guadalupe in 1420, one of Spain's most important monasteries and a UNESCO World Heritage Site.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/guadalupe"
+    },
+    {
+      "id": "erding",
+      "name": "Erding",
+      "location": "Erding, Germany",
+      "country": "Germany",
+      "year": 1417,
+      "yearLabel": "1417",
+      "century": "15th Century",
+      "types": [
+        "Levitation",
+        "Desecration"
+      ],
+      "status": "Locally Recognized",
+      "summary": "In 1417, a consecrated Host began to bleed during Mass in full view of the congregation, confirming the Real Presence of Christ.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/erding"
+    },
+    {
+      "id": "herentals",
+      "name": "Herentals",
+      "location": "Herentals, Belgium",
+      "country": "Belgium",
+      "year": 1412,
+      "yearLabel": "1412",
+      "century": "15th Century",
+      "types": [
+        "Fire",
+        "Levitation",
+        "Protection",
+        "Incorruption"
+      ],
+      "status": "Historically Recognized",
+      "summary": "In 1412, a fire destroyed a church but left a monstrance containing the Blessed Sacrament untouched, suspended in mid-air above the flames.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/herentals"
+    },
+    {
+      "id": "bagno-di-romagna",
+      "name": "Bagno di Romagna",
+      "location": "Bagno di Romagna, Italy",
+      "country": "Italy",
+      "year": 1412,
+      "yearLabel": "1412",
+      "century": "15th Century",
+      "types": [
+        "Blood",
+        "Incorruption",
+        "Scientific"
+      ],
+      "status": "Locally Recognized",
+      "summary": "In 1412, a doubting priest witnessed the consecrated wine transform into living blood that flowed onto the corporal. Scientific analysis in 1958 confirmed human blood.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/bagno-di-romagna"
+    },
+    {
+      "id": "weiten-raxendorf",
+      "name": "Weiten-Raxendorf",
+      "location": "Weiten-Raxendorf, Austria",
+      "country": "Austria",
+      "year": 1411,
+      "yearLabel": "1411",
+      "century": "15th Century",
+      "types": [
+        "Incorruption",
+        "Protection",
+        "Desecration",
+        "Fire",
+        "Levitation"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Consecrated Hosts thrown into a swamp by thieves in 1513 were found intact and glowing four weeks later, perfectly preserved.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/weiten-raxendorf"
+    },
+    {
+      "id": "ludbreg",
+      "name": "Ludbreg",
+      "location": "Ludbreg, Croatia",
+      "country": "Croatia",
+      "year": 1411,
+      "yearLabel": "1411",
+      "century": "15th Century",
+      "types": [
+        "Blood",
+        "Incorruption",
+        "Scientific"
+      ],
+      "status": "Officially Recognized",
+      "summary": "In 1411, a doubting priest saw wine transform into visible Blood during Mass. The Precious Blood has been preserved for 600+ years in Ludbreg.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/ludbreg"
+    },
+    {
+      "id": "bois-seigneur-isaac",
+      "name": "Bois-Seigneur-Isaac",
+      "location": "Bois-Seigneur-Isaac, Belgium",
+      "country": "Belgium",
+      "year": 1405,
+      "yearLabel": "1405",
+      "century": "15th Century",
+      "types": [
+        "Blood",
+        "Incorruption"
+      ],
+      "status": "Diocese Approved",
+      "summary": "In 1405, a chaplain doubting the Real Presence saw the Host bleed during Mass. The Blood flowed onto the corporal, which is still preserved today.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/bois-seigneur-isaac"
+    },
+    {
+      "id": "boxmeer",
+      "name": "Boxmeer",
+      "location": "Boxmeer, Netherlands",
+      "country": "Netherlands",
+      "year": 1400,
+      "yearLabel": "1400",
+      "century": "15th Century",
+      "types": [
+        "Blood",
+        "Incorruption",
+        "Miraculous Behavior"
+      ],
+      "status": "Vatican Approved",
+      "summary": "During Mass in 1400, wine transformed into Blood and bubbled out of the chalice onto the corporal after priest doubted Real Presence.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/boxmeer"
+    },
+    {
+      "id": "poznan",
+      "name": "Poznan",
+      "location": "Poznań, Poland",
+      "country": "Poland",
+      "year": 1399,
+      "yearLabel": "1399",
+      "century": "14th Century",
+      "types": [
+        "Blood",
+        "Desecration",
+        "Protection",
+        "Miraculous Behavior"
+      ],
+      "status": "Officially Recognized",
+      "summary": "In 1399, three Hosts stolen by thieves began to bleed when thrown into a swamp. They were recovered and preserved in Poznań Cathedral.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/poznan"
+    },
+    {
+      "id": "moncada",
+      "name": "Moncada",
+      "location": "Moncada, Spain",
+      "country": "Spain",
+      "year": 1392,
+      "yearLabel": "1392",
+      "century": "14th Century",
+      "types": [
+        "Apparition",
+        "Miraculous Behavior"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Baby Jesus appeared in a consecrated Host to confirm the validity of a priest's ordination during the Western Schism in 1392, witnessed by the future St. Inés de Moncada.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/moncada"
+    },
+    {
+      "id": "seefeld",
+      "name": "Seefeld",
+      "location": "Seefeld, Austria",
+      "country": "Austria",
+      "year": 1384,
+      "yearLabel": "1384",
+      "century": "14th Century",
+      "types": [
+        "Blood",
+        "Desecration"
+      ],
+      "status": "Historically Recognized",
+      "summary": "In 1384, a proud knight demanded a large Host during Communion, causing it to bleed and the church floor to swallow him as divine punishment.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/seefeld"
+    },
+    {
+      "id": "wilsnack",
+      "name": "Wilsnack",
+      "location": "Wilsnack, Germany",
+      "country": "Germany",
+      "year": 1383,
+      "yearLabel": "1383",
+      "century": "14th Century",
+      "types": [
+        "Blood",
+        "Fire",
+        "Incorruption",
+        "Protection"
+      ],
+      "status": "Officially Recognized",
+      "summary": "In 1383, three consecrated Hosts survived a devastating fire and were found intact with drops of blood, creating one of medieval Europe's most important pilgrimage sites until their destruction in 1552.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/wilsnack"
+    },
+    {
+      "id": "boxtel-hoogstraten",
+      "name": "Boxtel-Hoogstraten",
+      "location": "Boxtel, Netherlands",
+      "country": "Netherlands",
+      "year": 1380,
+      "yearLabel": "1380",
+      "century": "14th Century",
+      "types": [
+        "Blood",
+        "Incorruption"
+      ],
+      "status": "Officially Recognized",
+      "summary": "White wine transformed into Blood after being spilled during Mass, staining the corporal and altar cloth permanently.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/boxtel-hoogstraten"
+    },
+    {
+      "id": "middleburg-lovanio",
+      "name": "Middleburg-Lovanio",
+      "location": "Middleburg, Netherlands",
+      "country": "Netherlands",
+      "year": 1374,
+      "yearLabel": "1374",
+      "century": "14th Century",
+      "types": [
+        "Blood",
+        "Miraculous Behavior"
+      ],
+      "status": "Diocese Verified",
+      "summary": "During Holy Communion in St. Peter's Church, the consecrated Host changed into bleeding flesh after being received by a servant named Jan.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/middleburg-lovanio"
+    },
+    {
+      "id": "brussels",
+      "name": "Brussels",
+      "location": "Brussels, Belgium",
+      "country": "Belgium",
+      "year": 1370,
+      "yearLabel": "1370",
+      "century": "14th Century",
+      "types": [
+        "Blood",
+        "Desecration"
+      ],
+      "status": "Derecognized",
+      "summary": "In 1370, Jews were allegedly accused of stealing and stabbing Hosts causing them to bleed, leading to persecution. Modern scholarship questions this blood libel narrative.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/brussels"
+    },
+    {
+      "id": "cimballa",
+      "name": "Cimballa",
+      "location": "Cimballa, Spain",
+      "country": "Spain",
+      "year": 1370,
+      "yearLabel": "1370",
+      "century": "14th Century",
+      "types": [
+        "Blood",
+        "Miraculous Behavior"
+      ],
+      "status": "Diocese Verified",
+      "summary": "A doubting priest witnessed the Host transform into flesh and flow blood during Mass in 1370. The miracle led him to retire to a monastery in penance.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/cimballa"
+    },
+    {
+      "id": "macerata",
+      "name": "Macerata",
+      "location": "Macerata, Italy",
+      "country": "Italy",
+      "year": 1356,
+      "yearLabel": "1356",
+      "century": "14th Century",
+      "types": [
+        "Blood"
+      ],
+      "status": "Officially Recognized",
+      "summary": "In 1356, a doubting priest saw Blood flow from the Host during the breaking of the bread.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/macerata"
+    },
+    {
+      "id": "alboraya-alm-cera",
+      "name": "Alboraya-Almácera",
+      "location": "Alboraya-Almácera, Spain",
+      "country": "Spain",
+      "year": 1348,
+      "yearLabel": "1348",
+      "century": "14th Century",
+      "types": [
+        "Protection",
+        "Incorruption"
+      ],
+      "status": "Officially Recognized",
+      "summary": "Three fish rescued consecrated Hosts that fell into a river and returned them to a priest by holding them in their mouths.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/alboraya-alm-cera"
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "location": "Amsterdam, Netherlands",
+      "country": "Netherlands",
+      "year": 1345,
+      "yearLabel": "1345",
+      "century": "14th Century",
+      "types": [
+        "Fire",
+        "Incorruption",
+        "Levitation",
+        "Healing"
+      ],
+      "status": "Historically Recognized",
+      "summary": "A consecrated Host thrown into a fireplace was found the next day completely intact and suspended in air, glowing with strange light.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/amsterdam"
+    },
+    {
+      "id": "stiphout",
+      "name": "Stiphout",
+      "location": "Stiphout, Netherlands",
+      "country": "Netherlands",
+      "year": 1342,
+      "yearLabel": "1342",
+      "century": "14th Century",
+      "types": [
+        "Fire",
+        "Protection",
+        "Incorruption"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Consecrated Hosts were miraculously preserved from flames that destroyed the entire church during a lightning strike.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/stiphout"
+    },
+    {
+      "id": "miraculous-communion-of-blessed-imelda-lambertini",
+      "name": "Miraculous Communion of Blessed Imelda Lambertini",
+      "location": "Bologna, Italy",
+      "country": "Italy",
+      "year": 1333,
+      "yearLabel": "1333",
+      "century": "14th Century",
+      "types": [
+        "Levitation",
+        "Fire",
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Host radiating light rose up and stopped before 11-year-old Imelda who died immediately after receiving it.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/miraculous-communion-of-blessed-imelda-lambertini"
+    },
+    {
+      "id": "blanot",
+      "name": "Blanot",
+      "location": "Blanot, France",
+      "country": "France",
+      "year": 1331,
+      "yearLabel": "1331",
+      "century": "14th Century",
+      "types": [
+        "Blood",
+        "Incorruption"
+      ],
+      "status": "Officially Recognized",
+      "summary": "During Mass on Easter 1331, a Host fell and transformed into Blood, staining the communion cloth. Despite washing, the stain grew darker and larger.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/blanot"
+    },
+    {
+      "id": "walld-rn",
+      "name": "Walldürn",
+      "location": "Walldürn, Germany",
+      "country": "Germany",
+      "year": 1330,
+      "yearLabel": "1330",
+      "century": "14th Century",
+      "types": [
+        "Blood",
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "In 1330, spilled Precious Blood formed an image of Christ Crucified and eleven smaller crucifixes on the altar cloth, creating one of Germany's most famous Eucharistic relics.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/walld-rn"
+    },
+    {
+      "id": "cascia",
+      "name": "Cascia",
+      "location": "Siena, Italy",
+      "country": "Italy",
+      "year": 1330,
+      "yearLabel": "1330",
+      "century": "14th Century",
+      "types": [
+        "Blood",
+        "Apparition"
+      ],
+      "status": "Officially Recognized",
+      "summary": "In 1330 Siena, a priest improperly carried a Host in his breviary. It transformed into blood, staining the pages still preserved in Cascia today.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/cascia"
+    },
+    {
+      "id": "herkenrode-hasselt",
+      "name": "Herkenrode-Hasselt",
+      "location": "Herkenrode, Belgium",
+      "country": "Belgium",
+      "year": 1317,
+      "yearLabel": "1317",
+      "century": "14th Century",
+      "types": [
+        "Desecration",
+        "Fire",
+        "Incorruption",
+        "Protection"
+      ],
+      "status": "Documented",
+      "summary": "Consecrated Hosts thrown into the Demer River by thieves in 1317 were found floating in a bright light days later, perfectly preserved.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/herkenrode-hasselt"
+    },
+    {
+      "id": "fiecht",
+      "name": "Fiecht",
+      "location": "Fiecht, Austria",
+      "country": "Austria",
+      "year": 1310,
+      "yearLabel": "1310",
+      "century": "14th Century",
+      "types": [
+        "Blood",
+        "Incorruption"
+      ],
+      "status": "Documented",
+      "summary": "During Mass, wine consecrated by a doubting priest changed to Blood, boiled and overflowed the chalice, remaining fresh after 170 years.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/fiecht"
+    },
+    {
+      "id": "o-cebreiro",
+      "name": "O'Cebreiro",
+      "location": "O'Cebreiro, Spain",
+      "country": "Spain",
+      "year": 1300,
+      "yearLabel": "circa 1300",
+      "century": "14th Century",
+      "types": [
+        "Blood"
+      ],
+      "status": "Locally Recognized",
+      "summary": "Around 1300, a doubting monk witnessed the Host transform into flesh and the wine into blood during Mass. A farmer had traveled through a blizzard to attend, restoring the monk's faith.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/o-cebreiro"
+    },
+    {
+      "id": "breda-niervaart",
+      "name": "Breda-Niervaart",
+      "location": "Breda, Netherlands",
+      "country": "Netherlands",
+      "year": 1300,
+      "yearLabel": "1300",
+      "century": "14th Century",
+      "types": [
+        "Incorruption",
+        "Protection",
+        "Desecration"
+      ],
+      "status": "Diocese Verified",
+      "summary": "A consecrated Host stolen by Spanish soldiers was found intact by farmer Jan Bautoen on June 24, 1300.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/breda-niervaart"
+    },
+    {
+      "id": "angelic-communion-of-blessed-emilia-bicchieri",
+      "name": "Angelic Communion of Blessed Emilia Bicchieri",
+      "location": "Vercelli, Italy",
+      "country": "Italy",
+      "year": 1300,
+      "yearLabel": "circa 1300",
+      "century": "13th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Angel appeared and gave Communion to foundress who missed Mass while caring for sick sister.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/angelic-communion-of-blessed-emilia-bicchieri"
+    },
+    {
+      "id": "gerona",
+      "name": "Gerona",
+      "location": "Girona, Spain",
+      "country": "Spain",
+      "year": 1297,
+      "yearLabel": "1297",
+      "century": "13th Century",
+      "types": [
+        "Blood"
+      ],
+      "status": "Officially Recognized",
+      "summary": "A doubting priest in 1297 found the Host transformed into blood-dripping flesh in his mouth during Communion, unable to swallow it.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/gerona"
+    },
+    {
+      "id": "eucharistic-vision-of-blessed-angela-of-foligno",
+      "name": "Eucharistic Vision of Blessed Angela of Foligno",
+      "location": "Foligno, Italy",
+      "country": "Italy",
+      "year": 1296,
+      "yearLabel": "1296-1309",
+      "century": "13th Century",
+      "types": [
+        "Apparition",
+        "Healing"
+      ],
+      "status": "Officially Recognized",
+      "summary": "Saint Angela of Foligno experienced a vision of Christ as a small child appearing great and majestic like a king during Mass.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/eucharistic-vision-of-blessed-angela-of-foligno"
+    },
+    {
+      "id": "gruaro-valvasone",
+      "name": "Gruaro (Valvasone)",
+      "location": "Gruaro, Italy",
+      "country": "Italy",
+      "year": 1294,
+      "yearLabel": "1294",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Desecration"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Blood flowed from a consecrated Host found among altar linens being washed at a public wash house.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/gruaro-valvasone"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "location": "Paris, France",
+      "country": "France",
+      "year": 1290,
+      "yearLabel": "1290",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Fire",
+        "Levitation",
+        "Desecration",
+        "Apparition"
+      ],
+      "status": "Officially Recognized",
+      "summary": "In 1290, a man stabbed a Host causing it to bleed, then it survived fire and boiling water, finally rising as a crucifix before being rescued.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/paris"
+    },
+    {
+      "id": "glotowo",
+      "name": "Glotowo",
+      "location": "Głotowo, Poland",
+      "country": "Poland",
+      "year": 1290,
+      "yearLabel": "1290",
+      "century": "13th Century",
+      "types": [
+        "Incorruption",
+        "Miraculous Behavior",
+        "Protection"
+      ],
+      "status": "Diocese Verified",
+      "summary": "In 1290, a man stabbed a Host he had stolen, causing it to bleed. The miraculous Host is preserved in the Church of the Annunciation in Głotowo.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/glotowo"
+    },
+    {
+      "id": "jesus-giving-communion-to-blessed-james-of-montieri",
+      "name": "Jesus Giving Communion to Blessed James of Montieri",
+      "location": "Montieri, Italy",
+      "country": "Italy",
+      "year": 1289,
+      "yearLabel": "Unknown (died 1289)",
+      "century": "13th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Jesus Christ personally gave Communion to blessed who lived for long periods nourished only by the Eucharist.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/jesus-giving-communion-to-blessed-james-of-montieri"
+    },
+    {
+      "id": "kranenburg",
+      "name": "Kranenburg",
+      "location": "Kranenburg, Germany",
+      "country": "Germany",
+      "year": 1280,
+      "yearLabel": "1280",
+      "century": "13th Century",
+      "types": [
+        "Apparition",
+        "Incorruption",
+        "Desecration"
+      ],
+      "status": "Locally Recognized",
+      "summary": "In 1280, a woman who stole a Host for witchcraft purposes saw it begin to bleed, leading to her immediate conversion and confession.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/kranenburg"
+    },
+    {
+      "id": "kranenburg-bei-kleve",
+      "name": "Kranenburg bei Kleve",
+      "location": "Kranenburg, Germany",
+      "country": "Germany",
+      "year": 1280,
+      "yearLabel": "1280",
+      "century": "13th Century",
+      "types": [],
+      "status": "Documented",
+      "summary": "Local tradition holds that in 1280, a consecrated Host in Kranenburg allegedly began to bleed or show a visible image of the crucified Christ, witnessed by the faithful.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/kranenburg-bei-kleve"
+    },
+    {
+      "id": "offida",
+      "name": "Offida",
+      "location": "Offida, Italy",
+      "country": "Italy",
+      "year": 1273,
+      "yearLabel": "1273",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Flesh",
+        "Desecration",
+        "Incorruption"
+      ],
+      "status": "Officially Recognized",
+      "summary": "In 1273, a Host used for witchcraft transformed into living Flesh and bled when a woman attempted to burn it.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/offida"
+    },
+    {
+      "id": "bruges",
+      "name": "Bruges",
+      "location": "Bruges, Belgium",
+      "country": "Belgium",
+      "year": 1270,
+      "yearLabel": "1270",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Desecration"
+      ],
+      "status": "Documented",
+      "summary": "In 1270, a man stabbed a stolen Host, causing it to bleed. The Precious Blood relics are preserved in the Basilica of the Holy Blood in Bruges.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/bruges"
+    },
+    {
+      "id": "miraculous-communion-of-saint-agnes-segni",
+      "name": "Miraculous Communion of Saint Agnes Segni",
+      "location": "Proceno, Italy",
+      "country": "Italy",
+      "year": 1268,
+      "yearLabel": "1268-1317",
+      "century": "13th Century",
+      "types": [
+        "Apparition",
+        "Healing"
+      ],
+      "status": "Officially Recognized",
+      "summary": "Dominican Saint Agnes Segni received Holy Communion from an angel when she missed Mass due to prolonged prayer in the monastery garden.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/miraculous-communion-of-saint-agnes-segni"
+    },
+    {
+      "id": "miraculous-communion-of-saint-clare-of-montefalco",
+      "name": "Miraculous Communion of Saint Clare of Montefalco",
+      "location": "Montefalco, Italy",
+      "country": "Italy",
+      "year": 1268,
+      "yearLabel": "1268-1308",
+      "century": "13th Century",
+      "types": [
+        "Apparition",
+        "Incorruption"
+      ],
+      "status": "Officially Recognized",
+      "summary": "Saint Clare of Montefalco received Holy Communion directly from Christ after being refused Communion for not wearing her mantle.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/miraculous-communion-of-saint-clare-of-montefalco"
+    },
+    {
+      "id": "santarem",
+      "name": "Santarem",
+      "location": "Santarém, Portugal",
+      "country": "Portugal",
+      "year": 1266,
+      "yearLabel": "1266",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Fire",
+        "Desecration"
+      ],
+      "status": "Historically Recognized",
+      "summary": "A consecrated Host stolen for a love potion began bleeding and emitting brilliant light, leading to the woman's conversion and the relic's preservation.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/santarem"
+    },
+    {
+      "id": "bolsena",
+      "name": "Bolsena",
+      "location": "Bolsena, Italy",
+      "country": "Italy",
+      "year": 1263,
+      "yearLabel": "1263",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Scientific"
+      ],
+      "status": "Historically Recognized",
+      "summary": "A doubting priest is said to have witnessed blood seeping from the Host during Mass in 1263. Tradition links this miracle to Pope Urban IV's establishment of the Feast of Corpus Christi the following year — for which he commissioned St. Thomas Aquinas to write the liturgy — though the papal bull itself does not mention Bolsena.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/bolsena"
+    },
+    {
+      "id": "the-most-precious-blood-of-jesus-neuvy-saint-s-pulcre",
+      "name": "The Most Precious Blood of Jesus - Neuvy Saint Sépulcre",
+      "location": "Neuvy-Saint-Sépulcre, France",
+      "country": "France",
+      "year": 1257,
+      "yearLabel": "1257",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Incorruption"
+      ],
+      "status": "Vatican Approved",
+      "summary": "Two drops of Blood from Jesus Christ collected on Calvary during the Passion, brought to France in 1257 by Cardinal Eudes returning from the Holy Land.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/the-most-precious-blood-of-jesus-neuvy-saint-s-pulcre"
+    },
+    {
+      "id": "regensburg",
+      "name": "Regensburg",
+      "location": "Regensburg (Ratisbonne), Germany",
+      "country": "Germany",
+      "year": 1255,
+      "yearLabel": "1255",
+      "century": "13th Century",
+      "types": [
+        "Protection",
+        "Miraculous Behavior",
+        "Apparition"
+      ],
+      "status": "Diocese Verified",
+      "summary": "A priest carrying Holy Viaticum slipped while crossing a plank over a stream and dropped the ciborium containing consecrated Hosts on Holy Thursday.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/regensburg"
+    },
+    {
+      "id": "douai",
+      "name": "Douai",
+      "location": "Douai, France",
+      "country": "France",
+      "year": 1254,
+      "yearLabel": "1254",
+      "century": "13th Century",
+      "types": [
+        "Levitation",
+        "Apparition",
+        "Incorruption"
+      ],
+      "status": "Officially Recognized",
+      "summary": "In 1254, a dropped Host levitated and a Child appeared on it, later transforming to show Christ's face crowned with thorns with blood on His forehead.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/douai"
+    },
+    {
+      "id": "the-most-holy-mystery-of-saint-john-of-the-abbesses",
+      "name": "The Most Holy Mystery of Saint John of the Abbesses",
+      "location": "San Juan de las Abadesas, Spain",
+      "country": "Spain",
+      "year": 1251,
+      "yearLabel": "1251",
+      "century": "13th Century",
+      "types": [
+        "Incorruption"
+      ],
+      "status": "Locally Recognized",
+      "summary": "A consecrated Host placed in a wooden crucifix in 1251 was discovered 175 years later, perfectly preserved and uncorrupted.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/the-most-holy-mystery-of-saint-john-of-the-abbesses"
+    },
+    {
+      "id": "santar-m",
+      "name": "Santarém",
+      "location": "Santarém, Portugal",
+      "country": "Portugal",
+      "year": 1247,
+      "yearLabel": "1247",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Fire",
+        "Desecration"
+      ],
+      "status": "Documented",
+      "summary": "A woman who stole a Host for a sorceress witnessed it bleeding. Multiple popes granted indulgences to this miracle, now preserved in a crystal vessel.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/santar-m"
+    },
+    {
+      "id": "saint-clare-of-assisi",
+      "name": "Saint Clare of Assisi",
+      "location": "Assisi, Italy",
+      "country": "Italy",
+      "year": 1240,
+      "yearLabel": "circa 1240",
+      "century": "13th Century",
+      "types": [
+        "Protection"
+      ],
+      "status": "Officially Recognized",
+      "summary": "Around 1240, St. Clare of Assisi drove away Saracen invaders by showing them the Blessed Sacrament, and a voice from the tabernacle promised divine protection.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/saint-clare-of-assisi"
+    },
+    {
+      "id": "daroca",
+      "name": "Daroca",
+      "location": "Daroca, Spain",
+      "country": "Spain",
+      "year": 1239,
+      "yearLabel": "1239",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Protection",
+        "Scientific"
+      ],
+      "status": "Officially Recognized",
+      "summary": "During a battle with Moorish forces in 1239, six consecrated Hosts began bleeding. Tied to a spear as a banner, they led Christian troops to victory in the Reconquest of Spain.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/daroca"
+    },
+    {
+      "id": "caravaca-de-la-cruz",
+      "name": "Caravaca de la Cruz",
+      "location": "Caravaca de la Cruz, Spain",
+      "country": "Spain",
+      "year": 1231,
+      "yearLabel": "1231",
+      "century": "13th Century",
+      "types": [
+        "Apparition",
+        "Miraculous Behavior"
+      ],
+      "status": "Vatican Approved",
+      "summary": "During Mass for a Muslim king in 1231, angels appeared carrying a double-armed cross. The king witnessed Baby Jesus in the Host, leading to his conversion and Baptism.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/caravaca-de-la-cruz"
+    },
+    {
+      "id": "florence",
+      "name": "Florence",
+      "location": "Florence, Italy",
+      "country": "Italy",
+      "year": 1230,
+      "yearLabel": "1230-1595",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Fire",
+        "Incorruption"
+      ],
+      "status": "Documented",
+      "summary": "Two miracles occurred: in 1230, wine became living Blood; in 1595, Hosts survived a fire and remain incorrupt after 400+ years.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/florence"
+    },
+    {
+      "id": "alatri",
+      "name": "Alatri",
+      "location": "Alatri, Italy",
+      "country": "Italy",
+      "year": 1228,
+      "yearLabel": "1228",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Flesh",
+        "Desecration"
+      ],
+      "status": "Officially Recognized",
+      "summary": "In 1228, a woman who stole a Host for a sorceress witnessed it transform into bleeding flesh and emit brilliant light, leading to her conversion. Traditionally associated with Pope Gregory IX's approval.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/alatri"
+    },
+    {
+      "id": "rimini",
+      "name": "Rimini",
+      "location": "Rimini, Italy",
+      "country": "Italy",
+      "year": 1227,
+      "yearLabel": "1227",
+      "century": "13th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Officially Recognized",
+      "summary": "In 1227, a mule knelt before the Eucharist held by St. Anthony of Padua, converting a heretic who had challenged the doctrine of the Real Presence.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/rimini"
+    },
+    {
+      "id": "meerssen",
+      "name": "Meerssen",
+      "location": "Meerssen, Netherlands",
+      "country": "Netherlands",
+      "year": 1222,
+      "yearLabel": "1222-1465",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Fire",
+        "Protection",
+        "Incorruption"
+      ],
+      "status": "Vatican Approved",
+      "summary": "In 1222, a woman stole a Host and hid it, but it began to bleed, revealing its location. The relic is still preserved in the Basilica of Meerssen.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/meerssen"
+    },
+    {
+      "id": "meerssen-1222",
+      "name": "Meerssen (1222)",
+      "location": "Meerssen, Netherlands",
+      "country": "Netherlands",
+      "year": 1222,
+      "yearLabel": "1222",
+      "century": "13th Century",
+      "types": [
+        "Blood"
+      ],
+      "status": "Locally Recognized",
+      "summary": "Living Blood dripped from the large Host during Sunday Mass and stained the corporal.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/meerssen-1222"
+    },
+    {
+      "id": "benningen",
+      "name": "Benningen",
+      "location": "Benningen, Germany",
+      "country": "Germany",
+      "year": 1216,
+      "yearLabel": "1216",
+      "century": "13th Century",
+      "types": [
+        "Blood",
+        "Desecration"
+      ],
+      "status": "Locally Recognized",
+      "summary": "In 1216, a doubting priest saw the wine transform into visible blood during the consecration at Mass, completely dispelling his doubts.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/benningen"
+    },
+    {
+      "id": "the-miracle-of-the-devoted-lambs-of-the-eucharist",
+      "name": "The Miracle of the Devoted Lambs of the Eucharist",
+      "location": "Rome, Italycirca",
+      "country": "Italycirca",
+      "year": 1210,
+      "yearLabel": "1210-1220",
+      "century": "13th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Lambs associated with Saint Francis showed extraordinary devotion and reverence during Mass and Eucharistic celebrations.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/the-miracle-of-the-devoted-lambs-of-the-eucharist"
+    },
+    {
+      "id": "li-ge",
+      "name": "Liège",
+      "location": "Liège, Belgium",
+      "country": "Belgium",
+      "year": 1208,
+      "yearLabel": "1208",
+      "century": "13th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Officially Recognized",
+      "summary": "St. Juliana of Liège received visions of Christ in the Eucharist in the 13th century, leading to the establishment of the Feast of Corpus Christi.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/li-ge"
+    },
+    {
+      "id": "augsburg",
+      "name": "Augsburg",
+      "location": "Augsburg, Germany",
+      "country": "Germany",
+      "year": 1194,
+      "yearLabel": "1194-1199",
+      "century": "12th Century",
+      "types": [
+        "Blood",
+        "Incorruption",
+        "Scientific",
+        "Desecration"
+      ],
+      "status": "Officially Recognized",
+      "summary": "A woman kept a consecrated Host at home for five years until it was discovered transformed into bleeding flesh connected by thin threads in 1199.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/augsburg"
+    },
+    {
+      "id": "ferrara",
+      "name": "Ferrara",
+      "location": "Ferrara, Italy",
+      "country": "Italy",
+      "year": 1171,
+      "yearLabel": "1171",
+      "century": "12th Century",
+      "types": [
+        "Blood"
+      ],
+      "status": "Officially Recognized",
+      "summary": "On Easter Sunday 1171, blood gushed from the Host during Mass, staining the ceiling of the crypt. The bloodstains remain visible today after more than 850 years.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/ferrara"
+    },
+    {
+      "id": "saint-bernard-converts-a-duke-with-the-eucharist",
+      "name": "Saint Bernard Converts a Duke with the Eucharist",
+      "location": "Chiaravalle, Italy",
+      "country": "Italy",
+      "year": 1134,
+      "yearLabel": "1134",
+      "century": "12th Century",
+      "types": [
+        "Healing",
+        "Protection",
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "Saint Bernard of Clairvaux converted the excommunicated William X, Duke of Aquitaine, by presenting him with the Blessed Sacrament, causing the duke to fall to his knees in repentance.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/saint-bernard-converts-a-duke-with-the-eucharist"
+    },
+    {
+      "id": "bettbrunn",
+      "name": "Bettbrunn",
+      "location": "Bettbrunn, Germany",
+      "country": "Germany",
+      "year": 1125,
+      "yearLabel": "1125",
+      "century": "12th Century",
+      "types": [
+        "Healing"
+      ],
+      "status": "Locally Recognized",
+      "summary": "In the 15th century, a Eucharistic miracle at a miraculous spring led to the construction of a chapel and a pilgrimage site known for healing.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/bettbrunn"
+    },
+    {
+      "id": "weingarten",
+      "name": "Weingarten",
+      "location": "Weingarten, Germany",
+      "country": "Germany",
+      "year": 1094,
+      "yearLabel": "1094",
+      "century": "11th Century",
+      "types": [
+        "Blood"
+      ],
+      "status": "Historically Recognized",
+      "summary": "A relic containing earth soaked with drops of Christ's Precious Blood from the Holy Land has been venerated at Weingarten since 1094.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/weingarten"
+    },
+    {
+      "id": "valencia",
+      "name": "Valencia",
+      "location": "Valencia, Spain",
+      "country": "Spain",
+      "year": 1055,
+      "yearLabel": "1055",
+      "century": "11th Century",
+      "types": [
+        "Blood"
+      ],
+      "status": "Documented",
+      "summary": "In 1055, a doubting priest witnessed the consecrated wine visibly transform into bright red blood during Mass.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/valencia"
+    },
+    {
+      "id": "s-peter-damian",
+      "name": "S. Peter Damian",
+      "location": "Unknown, Italy",
+      "country": "Italy",
+      "year": 1050,
+      "yearLabel": "1050",
+      "century": "11th Century",
+      "types": [
+        "Blood",
+        "Miraculous Behavior"
+      ],
+      "status": "Historically Recognized",
+      "summary": "In 1050, St. Peter Damian witnessed a stolen Host transform into visible flesh when a woman attempted to use it for sorcery.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/s-peter-damian"
+    },
+    {
+      "id": "ivorra",
+      "name": "Ivorra",
+      "location": "Ivorra, Spain",
+      "country": "Spain",
+      "year": 1010,
+      "yearLabel": "1010",
+      "century": "11th Century",
+      "types": [
+        "Blood",
+        "Miraculous Behavior"
+      ],
+      "status": "Officially Recognized",
+      "summary": "Around 1010, during Mass, the wine turned into blood and spilled from the chalice onto the altar cloth and floor, converting a doubting priest. Tradition holds that Pope Sergius IV certified the miracle.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/ivorra"
+    },
+    {
+      "id": "lanciano",
+      "name": "Lanciano",
+      "location": "Lanciano, Italy",
+      "country": "Italy",
+      "year": 750,
+      "yearLabel": "circa 750",
+      "century": "8th Century",
+      "types": [
+        "Blood",
+        "Scientific",
+        "Incorruption"
+      ],
+      "status": "Historically Recognized",
+      "summary": "The oldest documented Eucharistic miracle, scientifically investigated in 1970-71. The Host transformed into cardiac tissue and the wine into human blood type AB, which remain preserved to this day.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/lanciano"
+    },
+    {
+      "id": "saint-egidio",
+      "name": "Saint Egidio",
+      "location": "Saint-Gilles-du-Gard, Francecirca 720-",
+      "country": "Francecirca 720-",
+      "year": 730,
+      "yearLabel": "730",
+      "century": "8th Century",
+      "types": [
+        "Apparition"
+      ],
+      "status": "Historically Recognized",
+      "summary": "During Mass celebrated by Saint Giles (Egidio), an angel appeared with a book containing Charles Martel's unconfessed sin, which miraculously faded away, granting absolution.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/saint-egidio"
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "location": "Rome, Italy",
+      "country": "Italy",
+      "year": 595,
+      "yearLabel": "595",
+      "century": "6th Century",
+      "types": [
+        "Blood"
+      ],
+      "status": "Historically Recognized",
+      "summary": "In 595, St. Gregory the Great prayed for a sign during Mass, and a Host turned into the appearance of a bleeding finger to convert a doubting woman.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/rome"
+    },
+    {
+      "id": "st-mary-of-egypt",
+      "name": "St. Mary of Egypt",
+      "location": "Jordan River Valley, Jordan",
+      "country": "Jordan",
+      "year": 421,
+      "yearLabel": "circa 421",
+      "century": "5th Century",
+      "types": [
+        "Levitation"
+      ],
+      "status": "Historically Recognized",
+      "summary": "St. Mary of Egypt received Communion from a floating Host brought by a priest after 47 years of penance in the desert in 5th century Egypt.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/st-mary-of-egypt"
+    },
+    {
+      "id": "saint-satyrus-saved-from-shipwreck-by-the-eucharist",
+      "name": "Saint Satyrus Saved from Shipwreck by the Eucharist",
+      "location": "Unknown, Mediterranean",
+      "country": "Mediterranean",
+      "year": 375,
+      "yearLabel": "circa 375",
+      "century": "4th Century",
+      "types": [
+        "Protection"
+      ],
+      "status": "Historically Recognized",
+      "summary": "St. Satyrus was miraculously saved from shipwreck by carrying the Eucharist in a handkerchief around his neck.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/saint-satyrus-saved-from-shipwreck-by-the-eucharist"
+    },
+    {
+      "id": "trani",
+      "name": "Trani",
+      "location": "Trani, Italy",
+      "country": "Italy",
+      "year": 0,
+      "yearLabel": "11th century",
+      "century": "11th Century",
+      "types": [
+        "Blood",
+        "Desecration",
+        "Incorruption"
+      ],
+      "status": "Documented",
+      "summary": "In the 11th century, a Host thrown into boiling oil turned to Flesh and bled profusely, converting the woman who had attempted to desecrate it.",
+      "sourceUrl": "https://eucharisticmiracles.faith/miracles/trani"
+    }
+  ]
+}
